@@ -1,0 +1,151 @@
+0 Severe FIFO 0.2
+0 Severe Fit-aware FIFO 0.2
+0 Severe Rule-based 0.0
+0 Severe Urgency-only 0.8
+0 Severe ARCS 0.8
+0 Severe No novelty 0.8
+0 Severe No contradiction 0.8
+0 Severe No age 0.8
+0 Severe Fixed weights 0.8
+0 Severe No size penalty 0.8
+0 Low FIFO 1.0
+0 Low Fit-aware FIFO 1.0
+0 Low Rule-based 1.0
+0 Low Urgency-only 1.0
+0 Low ARCS 1.0
+0 Low No novelty 1.0
+0 Low No contradiction 1.0
+0 Low No age 1.0
+0 Low Fixed weights 1.0
+0 Low No size penalty 1.0
+0 Moderate FIFO 1.0
+0 Moderate Fit-aware FIFO 1.0
+0 Moderate Rule-based 1.0
+0 Moderate Urgency-only 1.0
+0 Moderate ARCS 1.0
+0 Moderate No novelty 1.0
+0 Moderate No contradiction 1.0
+0 Moderate No age 1.0
+0 Moderate Fixed weights 1.0
+0 Moderate No size penalty 1.0
+0 High FIFO 1.0
+0 High Fit-aware FIFO 1.0
+0 High Rule-based 1.0
+0 High Urgency-only 1.0
+0 High ARCS 1.0
+0 High No novelty 1.0
+0 High No contradiction 1.0
+0 High No age 1.0
+0 High Fixed weights 1.0
+0 High No size penalty 1.0
+0 Intermittent FIFO 0.6
+0 Intermittent Fit-aware FIFO 0.6
+0 Intermittent Rule-based 0.4
+0 Intermittent Urgency-only 1.0
+0 Intermittent ARCS 1.0
+0 Intermittent No novelty 1.0
+0 Intermittent No contradiction 0.8
+0 Intermittent No age 1.0
+0 Intermittent Fixed weights 1.0
+0 Intermittent No size penalty 1.0
+1 Severe FIFO 0.2
+1 Severe Fit-aware FIFO 0.2
+1 Severe Rule-based 0.2
+1 Severe Urgency-only 0.8
+1 Severe ARCS 0.8
+1 Severe No novelty 0.8
+1 Severe No contradiction 0.8
+1 Severe No age 0.8
+1 Severe Fixed weights 0.8
+1 Severe No size penalty 0.8
+1 Low FIFO 1.0
+1 Low Fit-aware FIFO 1.0
+1 Low Rule-based 1.0
+1 Low Urgency-only 1.0
+1 Low ARCS 1.0
+1 Low No novelty 1.0
+1 Low No contradiction 1.0
+1 Low No age 1.0
+1 Low Fixed weights 1.0
+1 Low No size penalty 1.0
+1 Moderate FIFO 1.0
+1 Moderate Fit-aware FIFO 1.0
+1 Moderate Rule-based 1.0
+1 Moderate Urgency-only 1.0
+1 Moderate ARCS 1.0
+1 Moderate No novelty 1.0
+1 Moderate No contradiction 1.0
+1 Moderate No age 1.0
+1 Moderate Fixed weights 1.0
+1 Moderate No size penalty 1.0
+1 High FIFO 1.0
+1 High Fit-aware FIFO 1.0
+1 High Rule-based 1.0
+1 High Urgency-only 1.0
+1 High ARCS 1.0
+1 High No novelty 1.0
+1 High No contradiction 1.0
+1 High No age 1.0
+1 High Fixed weights 1.0
+1 High No size penalty 1.0
+1 Intermittent FIFO 0.4
+1 Intermittent Fit-aware FIFO 0.4
+1 Intermittent Rule-based 0.4
+1 Intermittent Urgency-only 1.0
+1 Intermittent ARCS 1.0
+1 Intermittent No novelty 1.0
+1 Intermittent No contradiction 0.8
+1 Intermittent No age 1.0
+1 Intermittent Fixed weights 1.0
+1 Intermittent No size penalty 1.0
+2 Severe FIFO 0.2
+2 Severe Fit-aware FIFO 0.2
+2 Severe Rule-based 0.2
+2 Severe Urgency-only 0.8
+2 Severe ARCS 0.8
+2 Severe No novelty 0.8
+2 Severe No contradiction 0.8
+2 Severe No age 0.8
+2 Severe Fixed weights 0.8
+2 Severe No size penalty 0.8
+2 Low FIFO 1.0
+2 Low Fit-aware FIFO 1.0
+2 Low Rule-based 1.0
+2 Low Urgency-only 1.0
+2 Low ARCS 1.0
+2 Low No novelty 1.0
+2 Low No contradiction 1.0
+2 Low No age 1.0
+2 Low Fixed weights 1.0
+2 Low No size penalty 1.0
+2 Moderate FIFO 1.0
+2 Moderate Fit-aware FIFO 1.0
+2 Moderate Rule-based 1.0
+2 Moderate Urgency-only 1.0
+2 Moderate ARCS 1.0
+2 Moderate No novelty 1.0
+2 Moderate No contradiction 1.0
+2 Moderate No age 1.0
+2 Moderate Fixed weights 1.0
+2 Moderate No size penalty 1.0
+2 High FIFO 1.0
+2 High Fit-aware FIFO 1.0
+2 High Rule-based 1.0
+2 High Urgency-only 1.0
+2 High ARCS 1.0
+2 High No novelty 1.0
+2 High No contradiction 1.0
+2 High No age 1.0
+2 High Fixed weights 1.0
+2 High No size penalty 1.0
+2 Intermittent FIFO 0.4
+2 Intermittent Fit-aware FIFO 0.4
+2 Intermittent Rule-based 0.4
+2 Intermittent Urgency-only 1.0
+2 Intermittent ARCS 1.0
+2 Intermittent No novelty 1.0
+2 Intermittent No contradiction 0.8
+2 Intermittent No age 1.0
+2 Intermittent Fixed weights 1.0
+2 Intermittent No size penalty 1.0
+BENCHMARK COMPLETE: results/benchmark

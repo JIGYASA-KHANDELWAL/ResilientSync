@@ -1,0 +1,6 @@
+scenario,FIFO,Fit-aware FIFO,Rule-based,Urgency-only,ARCS
+High,100.0,100.0,100.0,100.0,100.0
+Intermittent,6.67,6.67,6.67,40.0,40.0
+Low,20.0,20.0,13.33,80.0,80.0
+Moderate,100.0,100.0,100.0,100.0,100.0
+Severe,6.67,6.67,0.0,20.0,20.0

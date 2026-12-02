@@ -1,0 +1,13 @@
+0.910 label=1: Two injured people need help at the gate | A pair of injured individuals require assistance at the gate
+0.497 label=1: Water stock is exhausted | No drinking water remains
+0.596 label=1: Shelter has space for twenty people | Accommodation available for twenty persons
+0.911 label=1: Oxygen cylinders are needed urgently | Urgent request for oxygen cylinders
+0.780 label=0: Water stock is exhausted | Water stock has been replenished
+0.674 label=0: Two injured people at the gate | Two volunteers at the gate
+0.726 label=0: Shelter has space for twenty people | Shelter is full
+0.100 label=0: Oxygen cylinders are needed urgently | Daily attendance report completed
+threshold=0.65 precision=0.400 recall=0.500 F1=0.444
+threshold=0.75 precision=0.667 recall=0.500 F1=0.571
+threshold=0.80 precision=1.000 recall=0.500 F1=0.667
+threshold=0.85 precision=1.000 recall=0.500 F1=0.667
+threshold=0.90 precision=1.000 recall=0.500 F1=0.667

@@ -1,0 +1,6 @@
+scenario,ARCS,No novelty,No contradiction,No age,Fixed weights,No size penalty
+High,100.0,100.0,100.0,100.0,100.0,100.0
+Intermittent,40.0,40.0,40.0,40.0,40.0,40.0
+Low,80.0,80.0,80.0,80.0,80.0,80.0
+Moderate,100.0,100.0,100.0,100.0,100.0,100.0
+Severe,20.0,20.0,20.0,20.0,20.0,20.0

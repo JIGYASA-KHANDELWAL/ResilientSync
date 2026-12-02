@@ -1,0 +1,12 @@
+0.9996 label=1: The bridge is safe. | The bridge is unsafe.
+0.9998 label=1: The camp has water. | The camp has no water.
+0.9994 label=1: The road is open. | The road is closed.
+0.9994 label=1: The patient is conscious. | The patient is unconscious.
+0.0001 label=0: The camp has water. | Water is available at the camp.
+0.0040 label=0: The road is open. | The road is paved.
+0.0683 label=0: The patient is conscious. | The patient has a broken arm.
+0.0008 label=0: The bridge is safe. | The bridge is made of steel.
+threshold=0.5 precision=1.000 recall=1.000 F1=1.000
+threshold=0.65 precision=1.000 recall=1.000 F1=1.000
+threshold=0.8 precision=1.000 recall=1.000 F1=1.000
+threshold=0.9 precision=1.000 recall=1.000 F1=1.000
